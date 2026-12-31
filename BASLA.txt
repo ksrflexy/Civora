@@ -1,0 +1,9 @@
+CIVORA • FlexyLabs • 0.2 önizleme • Windows x64
+
+ZIP'in tamamını bir klasöre çıkar. Civora.exe dosyasını aç. Civora.pck ve Desktop.exe aynı klasörde kalmalı. Desktop.exe masaüstü bağlantısını yönetir, tek başına açılmaz. Yönetici izni gerekmez. İmzasız test sürümüdür.
+
+Sol tuşla sürükleyerek dön, tekerlekle yaklaş. H paneli açar ve kapatır. PNG kaydet panel olmadan Resimler klasörüne bir kare yazar.
+Odaklan düğmesi açıkken her üç tam dakikada bir şehir gelişim adımı kazanır. Şehir büyüdükçe boş parklar yapılaşır ve yükseklik sınırına ulaşılır. Yalnızca geçen süre ölçülür. Ayarlar ve tamamlanan dakikalar %APPDATA%/Godot/app_userdata/Civora altında saklanır. Eski LivingWallpaper kayıtları taşınmaz.
+Masaüstünü aç / kapat seçeneği ikinci bir çizim süreci açar. Başlangıç birkaç saniye sürebilir. Ana pencereyi küçült, kapatma. Yeniden aynı düğmeye basmak veya ana pencereyi kapatmak arka planı durdurur. Birden çok kopya açma.
+Tam ekranda dur seçeneği ana monitörü kaplayan başka bir uygulama öndeyken çizimi askıya alır. Odak sayacı devam eder. Bu özellik oyun dışındaki tam ekran pencerelerde de devreye girer. Ana ekran desteklenir. Masaüstü modu deneysel ve Explorer sürümüne bağlıdır. Çalışmazsa penceredeki önizlemeyi kullan. Açık kalan bir süreç olursa Görev Yöneticisi üzerinden Civora.exe süreçlerini kapat.
+Godot 4.8 ve Go ile oluşturuldu. Kaynak klasöründe proje ve Windows yardımcı programı var. Windows'ta canlı test yapılmadı.
